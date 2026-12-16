@@ -1,0 +1,34 @@
+VIDEO
+SOUND
+INTERFACE
+SAVE / LOAD
+RESUME
+BACK TO MAIN MENU
+MAIN MENU
+Render scale
+Motion blur
+Vertical sync
+Frame limit
+Master volume
+Mute all
+Dark mode
+OFF
+ON
+75%
+100%
+60 FPS
+UNLIMITED
+50%
+TEST SOUND
+In game:  P  /  ESC   opens settings
+SLOT 01    /    SUMMIT CAMP
+SLOT 01    /    EMPTY
+Saving replaces the current checkpoint.
+Start playing to save your position.
+SAVE GAME
+LOAD GAME
+Settings saved
+Could not save settings
+Checkpoint saved
+Could not save checkpoint
+Checkpoint unavailable
